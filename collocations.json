@@ -9,24 +9,12 @@
       "trad": "I'll have to deal with it."
     },
     {
-      "mot": "Il leur arrivait de faire qqch.",
-      "trad": "Имъ случалось..."
-    },
-    {
-      "mot": "Il m'arrive de faire qqch.",
-      "trad": "I happen to / I occasionally ..."
-    },
-    {
       "mot": "Il n'en fallait pas plus pour faire qqch.",
       "trad": "Ничего больше не нужно было, чтобы..."
     },
     {
       "mot": "Il nous tarde déjà !",
       "trad": "Мы уже с нетерпением ждем!"
-    },
-    {
-      "mot": "Il s'y prenait mal.",
-      "trad": "Получалось у него плохо."
     },
     {
       "mot": "J'ai cru voir un fantôme.",
@@ -37,47 +25,19 @@
       "trad": "Должно быть, я..."
     },
     {
-      "mot": "Je fais en sorte de faire qqch.",
-      "trad": "make sure to"
-    },
-    {
       "mot": "Je n'en suis pas à faire qqch.",
       "trad": "I'm not at the point yet of doing sth."
-    },
-    {
-      "mot": "Je ne m'y fie pas beaucoup.",
-      "trad": "Я не очень-то на это полагаюсь."
-    },
-    {
-      "mot": "Je ne peux pas m'en passer.",
-      "trad": "I can't do without it."
-    },
-    {
-      "mot": "Je ne sais pas comment m'y prendre.",
-      "trad": "Я не знаю, какъ за это взяться."
     },
     {
       "mot": "Je ne t'avais jamais vu cet air.",
       "trad": "I had never seen you look like that."
     },
     {
-      "mot": "Je serais bien en peine de faire qqch.",
-      "trad": "I would be hard-pressed to do sth."
-    },
-    {
       "mot": "Je verrais bien qqn. faire qqch.",
       "trad": "Легко могу себѣ представить, какъ..."
     },
     {
-      "mot": "J’ai bien fait de prendre quelques précautions…",
-      "trad": "I'm glad I took some precautions…"
-    },
-    {
       "mot": "J’ai cru tout d’abord à une comète d’un genre spécial.",
-      "trad": null
-    },
-    {
-      "mot": "Le ministre a bien fait de prendre cette décision.",
       "trad": null
     },
     {
@@ -93,20 +53,8 @@
       "trad": "Не то чтобы я особенно (въ прошломъ)"
     },
     {
-      "mot": "T'est-il déjà arrivé de [faire qqch.] ?",
-      "trad": null
-    },
-    {
-      "mot": "T'est-il déjà arrivé de faire qqch.?",
-      "trad": null
-    },
-    {
       "mot": "Vous n'avez plus de faire qqch.",
       "trad": "Вамъ больше не нужно..."
-    },
-    {
-      "mot": "avoir du mal à | n'être pas doué pour | être nul / nulle à (faire) qqch.",
-      "trad": null
     },
     {
       "mot": "avoir failli faire qqch.",
@@ -117,19 +65,11 @@
       "trad": "can't wait to"
     },
     {
-      "mot": "ce qui lui est arrivé",
-      "trad": null
-    },
-    {
       "mot": "dispenser qqn. de faire qqch.",
       "trad": "освобождать отъ обязанности"
     },
     {
-      "mot": "donner le meilleur de lui-même",
-      "trad": "do one's best"
-    },
-    {
-      "mot": "faire confiance à qqch.",
+      "mot": "faire confiance à qqch. | ne pas s'y fier beaucoup.",
       "trad": null
     },
     {
@@ -137,24 +77,12 @@
       "trad": "hurt one's feelings"
     },
     {
-      "mot": "faire de son mieux",
-      "trad": "do one's best"
-    },
-    {
-      "mot": "faire en sorte que qqch. se passe",
-      "trad": "assure that"
+      "mot": "faire en sorte de faire qqch. / que qqch. se passe",
+      "trad": "make sure to / that"
     },
     {
       "mot": "faire le rapprochement entre qqch. et qqch.",
-      "trad": null
-    },
-    {
-      "mot": "faire mieux de faire qqch.",
-      "trad": null
-    },
-    {
-      "mot": "faire passer qqch. pour qqch.",
-      "trad": null
+      "trad": "draw a connection between something and something else"
     },
     {
       "mot": "faire preuve de",
@@ -165,24 +93,8 @@
       "trad": "возвести что-н. к кому-н./чему-н."
     },
     {
-      "mot": "faire semblant de | faire mine de | feindre de faire qqch. | faire celui / celle qui s'y intéresse",
-      "trad": "притворяться, изображать"
-    },
-    {
-      "mot": "forcer qqn. à faire qqch.",
-      "trad": null
-    },
-    {
-      "mot": "jouer l'offusqué",
-      "trad": "изображать возмущеніе, оскорблённость"
-    },
-    {
       "mot": "me / te / la traiter d'égoïste",
       "trad": "называть эгоистомъ"
-    },
-    {
-      "mot": "n'arriver pas à faire qqch.",
-      "trad": null
     },
     {
       "mot": "n'en avoir que faire",
@@ -193,15 +105,11 @@
       "trad": "не подозрѣвать"
     },
     {
-      "mot": "peiner à faire qqch.",
-      "trad": "struggle to"
-    },
-    {
       "mot": "pour te changer les idées",
       "trad": "чтобы тебѣ развѣяться"
     },
     {
-      "mot": "pousser qqn. à faire qqch.",
+      "mot": "forcer qqn. à faire qqch. | pousser qqn. à faire qqch.",
       "trad": "drive smb. to do sth."
     },
     {
@@ -221,10 +129,6 @@
       "trad": "не отставать"
     },
     {
-      "mot": "qui aurait mieux faire de se taire",
-      "trad": "которому лучше было бы помолчать"
-    },
-    {
       "mot": "renoncer à qqch.",
       "trad": "отказаться отъ чего-либо"
     },
@@ -237,14 +141,6 @@
       "trad": "срываться на кого-нибудь"
     },
     {
-      "mot": "s'en sortir",
-      "trad": "сводить концы с концами"
-    },
-    {
-      "mot": "s'en tirer plutôt bien",
-      "trad": "to do rather well"
-    },
-    {
       "mot": "se borner à qqch. | se ramener à qqch.",
       "trad": "ограничиться чѣмъ-нибудь | сводиться къ чему-нибудь"
     },
@@ -253,7 +149,7 @@
       "trad": null
     },
     {
-      "mot": "se diriger plutôt vers",
+      "mot": "tendre vers qqch. | se diriger plutôt vers",
       "trad": "склоняться къ"
     },
     {
@@ -265,7 +161,7 @@
       "trad": null
     },
     {
-      "mot": "se passer de qqch.",
+      "mot": "se passer de qqch. / ne pas pouvoir s'en passer.",
       "trad": null
     },
     {
@@ -275,18 +171,6 @@
     {
       "mot": "se tenir à qqch.",
       "trad": "to stick to something"
-    },
-    {
-      "mot": "sortir gagnant-gagnant",
-      "trad": null
-    },
-    {
-      "mot": "s’épuiser à faire qqch.",
-      "trad": "тщетно пытаться"
-    },
-    {
-      "mot": "tendre vers qqch.",
-      "trad": null
     },
     {
       "mot": "tenir à qqn.",
@@ -305,10 +189,6 @@
       "trad": "перегибать палку"
     },
     {
-      "mot": "à laquelle, esprit curieux, il lui était arrivé de penser",
-      "trad": null
-    },
-    {
       "mot": "être bien décidée à s'en occuper",
       "trad": "твердо рѣшить этимъ заняться"
     },
@@ -321,20 +201,12 @@
       "trad": null
     },
     {
-      "mot": "être confronté à qqch.",
-      "trad": "столкнуться"
-    },
-    {
-      "mot": "être confronté à | faire face à",
+      "mot": "être confronté à qqch. | faire face à qqch.",
       "trad": "столкнуться"
     },
     {
       "mot": "être contraint de faire qqch.",
       "trad": "быть вынужденнымъ"
-    },
-    {
-      "mot": "être en mesure de trancher toutes ces questions",
-      "trad": "быть въ состояніи"
     },
     {
       "mot": "être en train de faire qqch.",
@@ -713,6 +585,44 @@
     {
       "mot": "éventuellement",
       "trad": "по обстоятельствамъ, возможно"
+    }
+  ],
+  "arrivées": [
+    {
+      "mot": "Il leur arrivait de faire qqch.",
+      "trad": "Имъ случалось..."
+    },
+    {
+      "mot": "Il m'arrive de faire qqch.",
+      "trad": "I happen to / I occasionally ..."
+    },
+    {
+      "mot": "T'est-il déjà arrivé de faire qqch. ?",
+      "trad": null
+    },
+    {
+      "mot": "ce qui lui est arrivé",
+      "trad": null
+    },
+    {
+      "mot": "à laquelle, esprit curieux, il lui était arrivé de penser",
+      "trad": null
+    },
+    {
+      "mot": "n'arriver pas à faire qqch.",
+      "trad": null
+    },
+    {
+      "mot": "Comment ça a pu arriver ?",
+      "trad": null
+    },
+    {
+      "mot": "Qu'est-ce qui est arrivé ?",
+      "trad": null
+    },
+    {
+      "mot": "Vous est-il déjà arrivé de faire qqch. ?",
+      "trad": null
     }
   ],
   "cas": [
@@ -1617,8 +1527,8 @@
       "trad": "however"
     },
     {
-      "mot": "pour autant que je me souvienne / puisse en juger,",
-      "trad": "as far as I remember / can judge"
+      "mot": "pour autant que je me souvienne | puisse en juger | pour autant que je sache,",
+      "trad": "as far as I remember / can judge / know"
     },
     {
       "mot": "puis, peu à peu",
@@ -3427,10 +3337,6 @@
       "trad": null
     },
     {
-      "mot": "pour autant que je sache",
-      "trad": null
-    },
-    {
       "mot": "pour le moins",
       "trad": "мягко говоря"
     },
@@ -4525,6 +4431,72 @@
     {
       "mot": "renfermer (une collection unique)",
       "trad": "содержать"
+    }
+  ],
+  "réussites": [
+    {
+      "mot": "Il s'y prenait mal.",
+      "trad": "Получалось у него плохо."
+    },
+    {
+      "mot": "Je ne sais pas comment m'y prendre.",
+      "trad": "Я не знаю, какъ за это взяться."
+    },
+    {
+      "mot": "Je serais bien en peine de faire qqch.",
+      "trad": "I would be hard-pressed to do sth."
+    },
+    {
+      "mot": "J’ai bien fait de prendre quelques précautions…",
+      "trad": "I'm glad I took some precautions…"
+    },
+    {
+      "mot": "Le ministre a bien fait de prendre cette décision.",
+      "trad": null
+    },
+    {
+      "mot": "avoir du mal à | n'être pas doué pour | être nul / nulle à (faire) qqch.",
+      "trad": null
+    },
+    {
+      "mot": "donner le meilleur de lui-même | faire de son mieux",
+      "trad": "do one's best"
+    },
+    {
+      "mot": "faire mieux de faire qqch.",
+      "trad": null
+    },
+    {
+      "mot": "n'arriver pas à faire qqch.",
+      "trad": null
+    },
+    {
+      "mot": "peiner à faire qqch.",
+      "trad": "struggle to"
+    },
+    {
+      "mot": "qui aurait mieux faire de se taire",
+      "trad": "которому лучше было бы помолчать"
+    },
+    {
+      "mot": "s'en sortir",
+      "trad": "сводить концы с концами"
+    },
+    {
+      "mot": "s'en tirer plutôt bien",
+      "trad": "to do rather well"
+    },
+    {
+      "mot": "sortir gagnant-gagnant",
+      "trad": null
+    },
+    {
+      "mot": "s’épuiser à faire qqch.",
+      "trad": "тщетно пытаться"
+    },
+    {
+      "mot": "être en mesure de trancher toutes ces questions",
+      "trad": "быть въ состояніи"
     }
   ],
   "sans": [

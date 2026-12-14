@@ -85,10 +85,23 @@
     "ingénieux",
     "rusé"
   ],
+  "investigate": [
+    "enquêter | faire une enquête",
+    "examiner",
+    "explorer",
+    "rechercher | faire des recherches",
+    "étudier"
+  ],
   "irrefutable": [
     "inattaquable",
     "irrécusable",
     "irréfutable"
+  ],
+  "miss an opportunity": [
+    "laisser passer une occasion",
+    "manquer une occasion",
+    "passer à côté d'une occasion",
+    "rater une occasion"
   ],
   "moderate": [
     "modéré",
@@ -106,6 +119,14 @@
     "emballement",
     "engouement",
     "être entraîné par"
+  ],
+  "pretend": [
+    "faire celui / celle qui s'y intéresse",
+    "faire mine de",
+    "faire passer qqch. pour qqch.",
+    "faire semblant de",
+    "feindre de faire qqch.",
+    "jouer l'offusqué"
   ],
   "provide": [
     "doter de",
@@ -162,7 +183,9 @@
     "soutenir"
   ],
   "tackle": [
+    "aborder",
     "s'attaquer à",
-    "aborder"
+    "s'occuper de",
+    "trancher"
   ]
 }
