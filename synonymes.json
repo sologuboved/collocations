@@ -80,6 +80,11 @@
     "Ce truc relève de la magie. [On classe la chose dans la catégorie 'magie']",
     "Ce truc touche à la psychologie."
   ],
+  "implicit": [
+    "implicite",
+    "sous-entendu",
+    "tacite"
+  ],
   "ingenious": [
     "inventif",
     "ingénieux",
@@ -112,8 +117,13 @@
     "tempéré"
   ],
   "nonsense": [
-    "des sornettes",
-    "le baratin"
+    "une bagatelle",
+    "le baratin",
+    "les billevesées",
+    "les broutilles",
+    "les fadaises",
+    "les sornettes",
+    "les sottises"
   ],
   "passions": [
     "convoitise",
