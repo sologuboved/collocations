@@ -110,11 +110,6 @@
     "se renseigner",
     "étudier"
   ],
-  "irrefutable": [
-    "inattaquable",
-    "irrécusable",
-    "irréfutable"
-  ],
   "miss an opportunity": [
     "laisser passer une occasion",
     "manquer une occasion",
@@ -210,5 +205,18 @@
     "s'attaquer à",
     "s'occuper de",
     "trancher"
+  ],
+  "weighty": [
+    "accablant",
+    "concluant",
+    "convaincant",
+    "d'une grande portée",
+    "démonstratif",
+    "inattaquable",
+    "incontestable",
+    "irrécusable",
+    "irréfutable",
+    "probant",
+    "solide"
   ]
 }
