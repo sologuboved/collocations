@@ -172,6 +172,16 @@
     "remarquable",
     "singulier"
   ],
+  "reserved": [
+    "coincé",
+    "détaché",
+    "inhibé",
+    "mesuré",
+    "renfermé",
+    "réservé",
+    "taciturne",
+    "timide"
+  ],
   "satisfy": [
     "combler",
     "satisfaire"

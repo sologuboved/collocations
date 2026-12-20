@@ -1765,36 +1765,6 @@
       "trad": null
     }
   ],
-  "effets": [
-    {
-      "mot": "faire subir",
-      "trad": null
-    },
-    {
-      "mot": "propice à qqch.",
-      "trad": "благопріятный для"
-    },
-    {
-      "mot": "soumettre",
-      "trad": "подвергать"
-    },
-    {
-      "mot": "subir",
-      "trad": "подвергаться, претерпѣвать"
-    },
-    {
-      "mot": "sujet à qqch.",
-      "trad": "быть подверженнымъ / склоннымъ къ чему-либо"
-    },
-    {
-      "mot": "susciter",
-      "trad": "вызывать"
-    },
-    {
-      "mot": "vivre des épreuves",
-      "trad": "пережить испытанія"
-    }
-  ],
   "figé": [
     {
       "mot": "(ne pas) faire son âge",
@@ -3313,7 +3283,7 @@
       "trad": "въ смыслѣ"
     },
     {
-      "mot": "au sens propre / figuré",
+      "mot": "à proprement parler | au sens propre / figuré",
       "trad": null
     },
     {
@@ -4919,6 +4889,34 @@
     {
       "mot": "se soucier peu de qqch.",
       "trad": "мало безпокоиться"
+    },
+    {
+      "mot": "faire subir",
+      "trad": null
+    },
+    {
+      "mot": "propice à qqch.",
+      "trad": "благопріятный для"
+    },
+    {
+      "mot": "soumettre",
+      "trad": "подвергать"
+    },
+    {
+      "mot": "subir",
+      "trad": "подвергаться, претерпѣвать"
+    },
+    {
+      "mot": "sujet à qqch.",
+      "trad": "быть подверженнымъ / склоннымъ къ чему-либо"
+    },
+    {
+      "mot": "susciter",
+      "trad": "вызывать"
+    },
+    {
+      "mot": "vivre des épreuves",
+      "trad": "пережить испытанія"
     }
   ],
   "style": [
