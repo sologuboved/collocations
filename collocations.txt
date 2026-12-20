@@ -13,8 +13,10 @@ Ma sœur me fait de la peine. ~ Мнѣ жаль мою сестру.
 Nous aviserons plus tard. | J'aviserai. ~ We'll decide later. | Тогда и подумаю.
 Pas que j'aie spécialement fait qqch. ... ~ Не то чтобы я особенно (въ прошломъ)
 Vous n'avez plus de faire qqch. ~ Вамъ больше не нужно...
+actionner un moyen de défense ~ задѣйствовать
 avoir failli faire qqch. ~ едва не
 avoir hâte de faire qqch. ~ can't wait to
+avoir le droit de faire qqch. / à qqch.
 dispenser qqn. de faire qqch. ~ освобождать отъ обязанности
 donner le qualificatif de "..." | qualifier de
 faire confiance à qqch. | ne pas s'y fier beaucoup.
@@ -25,10 +27,14 @@ faire place à qqch.
 faire preuve de ~ демонстрировать
 faire remonter à qqn./qqch. qqch. ~ возвести что-н. к кому-н./чему-н.
 forcer qqn. à faire qqch. | pousser qqn. à faire qqch. ~ drive smb. to do sth.
+ignorer n’avoir pas fait qqch. ~ be unaware of having failed to do something
 me / te / la traiter d'égoïste ~ называть эгоистомъ
 n'en avoir que faire ~ couldn't care less
+ne pas pouvoir se résoudre à faire qqch. / à ce que
+ne s'en laisser pas compter. ~ не давать себя въ обиду
 ne se douter pas que ~ не подозрѣвать
 pour te changer les idées ~ чтобы тебѣ развѣяться
+prendre qqch. pour qqch.
 pretendre faire qqch.
 prétendre avoir vu
 prévoir de | compter faire qqch. ~ планировать
@@ -41,6 +47,7 @@ se borner à qqch. | se ramener à qqch. ~ ограничиться чѣмъ-н�
 se conclure avec qqch.
 se donner à voir comme ~ показывать себя как
 se fonder sur qqch.
+se heurter à une nouvelle difficulté
 se passer de qqch. / ne pas pouvoir s'en passer.
 se refuser de faire qqch.
 se tenir à qqch. ~ to stick to something
@@ -136,6 +143,7 @@ raisonnablement
 rigoureusement
 socialement acceptable
 spécialement
+successivement ~ постепенно
 succinctement ~ лаконично
 suffisamment
 systématiquement
@@ -191,6 +199,7 @@ Et le but où nous tendons, qui nous dit que d’autres ne l’ont pas déjà at
 Il en résulte de... ~ This has resulted in
 Il résulte de tout cela que
 Quelle est la cause | l'origine | la raison de ... ?
+Quelle raison lui trouver ? ~ Какъ его объяснить?
 Résultat, ~ Въ рѣзультатѣ
 aboutir à des spéculations prématurées ~ привести
 afin de | en vue de | pour
@@ -215,6 +224,7 @@ developper
 découler de проистекать
 en raison de
 entraîner
+et pour cause ~ и небезпричинно
 et pour cause ! ~ and for a good reason
 favoriser ; Le site est favorisé par de nombreux transports. ~ способствовать
 grâce à
@@ -333,6 +343,7 @@ de surcroît | de surplus ~ болѣе того
 en contrepartie ~ взамѣнъ
 en effet | en fait | effectivement
 en entier ~ цѣликомъ
+en forme de
 en gros ~ в цѣлом, грубо говоря
 en guise de qqch ~ by way of
 en règle générale ~ as a general rule
@@ -469,19 +480,13 @@ tourner qqch. de six degrés ~ повернуть на 6 градусовъ
 tout autour de toi
 tout droit ~ straight ahead
 travailler / étudier dans ce lieu
+traverser la France de bout en bout
 un petit village à 32 kilomètres à vol d’oiseau au nord-est de Besançon
 un peu partout ~ just about everywhere
 à deux pas de l'arrêt ~ въ двухъ шагахъ отъ остановки
 à la radio • télé
-
-EFFETS
-faire subir
-propice à qqch. ~ благопріятный для
-soumettre ~ подвергать
-subir ~ подвергаться, претерпѣвать
-sujet à qqch. ~ быть подверженнымъ / склоннымъ къ чему-либо
-susciter ~ вызывать
-vivre des épreuves ~ пережить испытанія
+à quelques kilomètres de distance
+à une vitesse vertigineuse
 
 FIGÉ
 (ne pas) faire son âge ~ выглядѣть на свой возраст
@@ -527,6 +532,7 @@ de mal en pis ~ from bad to worse
 de mal en pis from ~ bad to worse
 de métier ~ по профессіи, профессіональный
 de toutes pièces ~ from scratch
+de vive voix
 de vive voix <-> par écrit
 deux hommes normaux par la taille et l’aspect
 donner d'ailleurs raison
@@ -574,6 +580,7 @@ plus fort que ce que qqch. n'a jamais été ~ stronger than ever
 pour la forme ~ half-heartedly
 pour paradoxe
 pousser à fond l’enquête ~ to pursue the investigation to the fullest
+prendre en défaut ~ to catch out
 pêle-mêle ~ вперемешку
 qqch. de rechange ~ запасной
 qqch. de secours ~ backup
@@ -618,6 +625,7 @@ voyer tout en noir
 à la limite d'agressif
 à la main ~ вручную
 à la pointe (de la technologie) ~ at the cutting edge
+à l’œil nu ~ невооруженнымъ взглядомъ
 à mi-chemin entre qqch. et qqch.
 à part entière ~ полноправный
 à part soi | en pensée ~ про себя
@@ -643,6 +651,7 @@ figurer parmi les plus importants du monde
 pris(e/es) en particulier ~ taken individually
 une espèce de qqch. ~ своего рода
 être de plus en plus nombreux à faire qqch.
+être seul(e)(s) à observer...
 
 IMPORTE
 L'important est de faire qqch.
@@ -803,6 +812,7 @@ PAROLES
 (c’est le cas de le dire) ~ pun intended
 , au premier abord, ~ въ первомъ приближеніи
 , c'est bien connu,
+, espérons-le, ; avec un peu de chance ~ hopefully
 , mais sait-on jamais ? | Qui sait ?
 , nuance ~ уточнимъ (ирон.)
 , paraît-il,
@@ -819,6 +829,7 @@ C'est hors de question !
 C'est toi qui vois. | À toi de voir. ~ Up to you.
 Cela ne veut pas dire que ~ Это не значитъ, что
 Cela va de soi. ~ That goes without saying.
+Cette réserve faite, ~ Съ этой оговоркой,
 Comme dit plus haut
 Comme tu dis. ~ Именно такъ.
 Comment dit-on "..." en français ?
@@ -844,6 +855,7 @@ Je ne veux pas te vexer, mais non merci.
 Je te signale que moi, je... ~ Заметь, что я...
 Le hic, ~ Вотъ въ чемъ проблема
 Les amis, faut qu'on se parle.
+Mais il faut noter aussi que...
 Mais que de [qqch.] faut-il supposer pour [faire qqch.] ! ~ But what a...!
 Non seulement ... mais encore (aussi)...
 Nous n’avons pas avancé d’un pas.
@@ -878,7 +890,6 @@ après tout, ~ after all
 au bout du compte | en fin de compte | tout compte faite | en définitive ~ въ конечномъ счетѣ
 au premier regard ~ на первый взглядъ
 au sens de ~ въ смыслѣ
-au sens propre / figuré
 au sens strict du terme
 au-delà de ce que l’on imagine ~ beyond what one might imagine
 autrement dit ~ иными словами
@@ -895,6 +906,7 @@ en clair ~ проще говоря
 en d’autres termes ~ in other words
 en peu de mots ~ вкратцѣ
 en plus ~ кромѣ того
+en premier lieu ~ въ первую очередь
 en résumé ~ короче говоря
 en une phrase
 et tout simplement ~ и просто
@@ -937,6 +949,7 @@ vu que ça approche ~ учитывая, что уже скоро
 à mon grand regret
 à plus forte raison qqn. / qqch. ~ что ужъ говорить о
 à première vue,
+à proprement parler | au sens propre / figuré
 à proprement parler | proprement dit(e)
 à vrai dire ~ по правдѣ говоря
 
@@ -1009,6 +1022,7 @@ La tour Eiffel a dû choquer au début.
 Le courant est bien passé. ~ Мы сразу нашли общій языкъ.
 Les choses ne se sont pas réellement passées de la sorte. ~ Things didn't actually happen that way.
 Les deux me vont. ~ Either is fine.
+Les partisans de cette théorie tiennent le raisonnement suivant
 L’objet présentait tour à tour, suivant ses mouvements et sa position, la forme d’un cercle, d’une assiette ou d’un cigare ~ въ зависимости отъ
 Mais croyez-moi, s’ils savaient ce que l’on en a fait, ils ne seraient pas contents !
 Mais il manquait quelqu'un pour que la soirée soit vraiment parfaite. ~ But someone was missing for the night to truly be perfect.
@@ -1026,6 +1040,7 @@ Quelle tuile ! C'était foutu ! ~ What a disaster! It was all over!
 Quelles pensées et quelles associations ce tableau t'évoque-t-il ?
 Raison de plus pour faire qqch.
 Ras-le-bol de l'état policier ! ~ хватитъ полицейщины
+Résultat : néant.
 Sur cette question trop d'idées me viennent en tête. Passons.
 Telle est la première question.
 Telles sont les questions que l’on aurait dû se poser d’abord naguère, sans avoir la moindre chance d’arriver à une réponse qui mette tout le monde d’accord.
@@ -1082,6 +1097,7 @@ avoir la moindre chance de faire qqch.
 dans la mesure du possible | autant que possible | du mieux possible ~ насколько возможно
 dans une certaine mesure ~ въ какой-то степени
 de cette envergure [about people & things] | de cette ampleur [about things] ~ такого масштаба
+de la taille d’un enfant
 de loin ~ by far
 de plus en plus
 de surcroît, ~ вдобавокъ
@@ -1093,6 +1109,7 @@ nettement plus ~ significantly more
 non plus non moins
 petit à petit ~ понемножку
 peu ou prou ~ plus ou moins
+prendre son essor
 pris à part ~ въ отдѣльности
 quel(le) que puisse être qqch. ~ каким/ой бы ни был/а...
 quelque peu ~ a little
@@ -1100,6 +1117,7 @@ quelques centaines de mètres à peine ~ barely a few hundred meters
 représenter 43 à 46 % des
 sans compter ceux qui ~ не считая тѣхъ
 se compter par dizaines
+trois groupes de témoins totalisant une centaine de personnes sur mille cinq cents que compte le village
 un par un ~ одинъ за другимъ
 un sur deux ~ каждый второй
 un tant soit peu ~ ~peu
@@ -1152,11 +1170,14 @@ lié à qqch. ~ связанный съ
 n'y faire exception ~ не исключеніе
 outre qqch./qqn. ~ помимо
 outre que faire qqch.
+par mon état d’étudiant en radio-électricité ~ by virtue of my status as
 pareillement ~ точно такъ же
 qqch. en est un (autre) ~ другой примѣръ того же
 quels que soient ~ whatever, regardless of
+s'apparenter beaucoup à qqch. ~ to bear a strong resemblance to
 s'appuyant sur qqch.
 se rapporter à ~ относиться
+semblable à ~ похожій на
 sur ce coup ~ по этому поводу
 tandis que ~ whereas
 tenir du miracle ~ сродни чуду
@@ -1185,6 +1206,7 @@ On ne peut rien à qqch. ~ There's nothing we can do about sth.
 Personne n'en a rien à faire de ces conneries. ~ Nobody gives a shit about this bullshit.
 Pour nous, ce n'était pas rien. ~ For us, it was no small matter.
 Rien de tel ici. ~ Ничего подобнаго здѣсь.
+Rien de tout cela ne donna rien.
 comme si de rien n'était ~ as if nothing had happened
 en partant de rien ~ съ нуля
 il n'y a rien à dire ~ ничего не скажешь
@@ -1192,6 +1214,7 @@ l'air de rien
 n'avoir rien à y faire ~ нечего там дѣлать
 pouvoir faire qqch. rien qu'en faisant qqch. ~ be able to do sth.just by doing sth.
 rien au regard de la réalité ~ ничто по сравненію съ реальностью
+rien n’interdit de
 rien à foutre ~ couldn't give a fuck
 Ça n'a rien à faire ici. ~ Этому здѣсь не мѣсто.
 Ça n'a rien à voir avec ce que... ~ This has nothing to do with...
@@ -1288,11 +1311,19 @@ se laisser soigner ~ дать позаботиться о себе
 se laisser séduire | tenter ~ поддаться искушению
 
 SENTIMENTS
+Il m’est venu à l’esprit que...
 Il y a quelque chose qui ne va pas chez moi. ~ Что-то со мной не такъ.
 Je m'étonne. Je n'y crois pas.
+faire subir
+propice à qqch. ~ благопріятный для
 se sentir + adjectif | ressentir + nom | éprouver + nom | sentir + que
 se sentir + adjectif | ressentir / éprouver + nom | sentir que
 se soucier peu de qqch. ~ мало безпокоиться
+soumettre ~ подвергать
+subir ~ подвергаться, претерпѣвать
+sujet à qqch. ~ быть подверженнымъ / склоннымъ къ чему-либо
+susciter ~ вызывать
+vivre des épreuves ~ пережить испытанія
 
 STYLE
 bouffer • manger • se restaurer
@@ -1379,6 +1410,7 @@ depuis lors ~ since then
 depuis maintenant déjà 20 ans ~ вотъ уже 20 лѣтъ
 depuis tout ce temps-là ~ all this time
 du jour au lendemain ~ overnight
+durant l'enfance
 dès le départ ~ from the very start
 dès lors ~ since then
 dès que possible ~ ASAP
@@ -1464,6 +1496,7 @@ une énième fois ~ въ сотый разъ
 à partir de quand ~ at what point, from when
 à partir du moment où
 à peine ~ едва
+à peut-être une minute d’intervalle
 à plus tard ~ на болѣе позднее время
 à plusieurs reprises
 à temps | à l'heure ~ своевременно | вовремя

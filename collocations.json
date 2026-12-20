@@ -57,12 +57,20 @@
       "trad": "Вамъ больше не нужно..."
     },
     {
+      "mot": "actionner un moyen de défense",
+      "trad": "задѣйствовать"
+    },
+    {
       "mot": "avoir failli faire qqch.",
       "trad": "едва не"
     },
     {
       "mot": "avoir hâte de faire qqch.",
       "trad": "can't wait to"
+    },
+    {
+      "mot": "avoir le droit de faire qqch. / à qqch.",
+      "trad": null
     },
     {
       "mot": "dispenser qqn. de faire qqch.",
@@ -117,12 +125,24 @@
       "trad": "couldn't care less"
     },
     {
+      "mot": "ne pas pouvoir se résoudre à faire qqch. / à ce que",
+      "trad": null
+    },
+    {
+      "mot": "ne s'en laisser pas compter.",
+      "trad": "не давать себя въ обиду"
+    },
+    {
       "mot": "ne se douter pas que",
       "trad": "не подозрѣвать"
     },
     {
       "mot": "pour te changer les idées",
       "trad": "чтобы тебѣ развѣяться"
+    },
+    {
+      "mot": "prendre qqch. pour qqch.",
+      "trad": null
     },
     {
       "mot": "pretendre faire qqch.",
@@ -170,6 +190,10 @@
     },
     {
       "mot": "se fonder sur qqch.",
+      "trad": null
+    },
+    {
+      "mot": "se heurter à une nouvelle difficulté",
       "trad": null
     },
     {
@@ -547,6 +571,10 @@
       "trad": null
     },
     {
+      "mot": "successivement",
+      "trad": "постепенно"
+    },
+    {
       "mot": "succinctement",
       "trad": "лаконично"
     },
@@ -749,6 +777,10 @@
       "trad": null
     },
     {
+      "mot": "Quelle raison lui trouver ?",
+      "trad": "Какъ его объяснить?"
+    },
+    {
       "mot": "Résultat,",
       "trad": "Въ рѣзультатѣ"
     },
@@ -843,6 +875,10 @@
     {
       "mot": "entraîner",
       "trad": null
+    },
+    {
+      "mot": "et pour cause",
+      "trad": "и небезпричинно"
     },
     {
       "mot": "et pour cause !",
@@ -1279,6 +1315,10 @@
     {
       "mot": "en entier",
       "trad": "цѣликомъ"
+    },
+    {
+      "mot": "en forme de",
+      "trad": null
     },
     {
       "mot": "en gros",
@@ -1749,6 +1789,10 @@
       "trad": null
     },
     {
+      "mot": "traverser la France de bout en bout",
+      "trad": null
+    },
+    {
       "mot": "un petit village à 32 kilomètres à vol d’oiseau au nord-est de Besançon",
       "trad": null
     },
@@ -1762,6 +1806,14 @@
     },
     {
       "mot": "à la radio • télé",
+      "trad": null
+    },
+    {
+      "mot": "à quelques kilomètres de distance",
+      "trad": null
+    },
+    {
+      "mot": "à une vitesse vertigineuse",
       "trad": null
     }
   ],
@@ -1937,6 +1989,10 @@
     {
       "mot": "de toutes pièces",
       "trad": "from scratch"
+    },
+    {
+      "mot": "de vive voix",
+      "trad": null
     },
     {
       "mot": "de vive voix <-> par écrit",
@@ -2127,6 +2183,10 @@
       "trad": "to pursue the investigation to the fullest"
     },
     {
+      "mot": "prendre en défaut",
+      "trad": "to catch out"
+    },
+    {
       "mot": "pêle-mêle",
       "trad": "вперемешку"
     },
@@ -2303,6 +2363,10 @@
       "trad": "at the cutting edge"
     },
     {
+      "mot": "à l’œil nu",
+      "trad": "невооруженнымъ взглядомъ"
+    },
+    {
       "mot": "à mi-chemin entre qqch. et qqch.",
       "trad": null
     },
@@ -2394,6 +2458,10 @@
     },
     {
       "mot": "être de plus en plus nombreux à faire qqch.",
+      "trad": null
+    },
+    {
+      "mot": "être seul(e)(s) à observer...",
       "trad": null
     }
   ],
@@ -2983,6 +3051,10 @@
       "trad": null
     },
     {
+      "mot": ", espérons-le, ; avec un peu de chance",
+      "trad": "hopefully"
+    },
+    {
       "mot": ", mais sait-on jamais ? | Qui sait ?",
       "trad": null
     },
@@ -3045,6 +3117,10 @@
     {
       "mot": "Cela va de soi.",
       "trad": "That goes without saying."
+    },
+    {
+      "mot": "Cette réserve faite,",
+      "trad": "Съ этой оговоркой,"
     },
     {
       "mot": "Comme dit plus haut",
@@ -3144,6 +3220,10 @@
     },
     {
       "mot": "Les amis, faut qu'on se parle.",
+      "trad": null
+    },
+    {
+      "mot": "Mais il faut noter aussi que...",
       "trad": null
     },
     {
@@ -3283,10 +3363,6 @@
       "trad": "въ смыслѣ"
     },
     {
-      "mot": "à proprement parler | au sens propre / figuré",
-      "trad": null
-    },
-    {
       "mot": "au sens strict du terme",
       "trad": null
     },
@@ -3349,6 +3425,10 @@
     {
       "mot": "en plus",
       "trad": "кромѣ того"
+    },
+    {
+      "mot": "en premier lieu",
+      "trad": "въ первую очередь"
     },
     {
       "mot": "en résumé",
@@ -3516,6 +3596,10 @@
     },
     {
       "mot": "à première vue,",
+      "trad": null
+    },
+    {
+      "mot": "à proprement parler | au sens propre / figuré",
       "trad": null
     },
     {
@@ -3801,6 +3885,10 @@
       "trad": "Either is fine."
     },
     {
+      "mot": "Les partisans de cette théorie tiennent le raisonnement suivant",
+      "trad": null
+    },
+    {
       "mot": "L’objet présentait tour à tour, suivant ses mouvements et sa position, la forme d’un cercle, d’une assiette ou d’un cigare",
       "trad": "въ зависимости отъ"
     },
@@ -3867,6 +3955,10 @@
     {
       "mot": "Ras-le-bol de l'état policier !",
       "trad": "хватитъ полицейщины"
+    },
+    {
+      "mot": "Résultat : néant.",
+      "trad": null
     },
     {
       "mot": "Sur cette question trop d'idées me viennent en tête. Passons.",
@@ -4081,6 +4173,10 @@
       "trad": "такого масштаба"
     },
     {
+      "mot": "de la taille d’un enfant",
+      "trad": null
+    },
+    {
       "mot": "de loin",
       "trad": "by far"
     },
@@ -4125,6 +4221,10 @@
       "trad": "plus ou moins"
     },
     {
+      "mot": "prendre son essor",
+      "trad": null
+    },
+    {
       "mot": "pris à part",
       "trad": "въ отдѣльности"
     },
@@ -4150,6 +4250,10 @@
     },
     {
       "mot": "se compter par dizaines",
+      "trad": null
+    },
+    {
+      "mot": "trois groupes de témoins totalisant une centaine de personnes sur mille cinq cents que compte le village",
       "trad": null
     },
     {
@@ -4355,6 +4459,10 @@
       "trad": null
     },
     {
+      "mot": "par mon état d’étudiant en radio-électricité",
+      "trad": "by virtue of my status as"
+    },
+    {
       "mot": "pareillement",
       "trad": "точно такъ же"
     },
@@ -4489,6 +4597,10 @@
       "trad": "Ничего подобнаго здѣсь."
     },
     {
+      "mot": "Rien de tout cela ne donna rien.",
+      "trad": null
+    },
+    {
       "mot": "comme si de rien n'était",
       "trad": "as if nothing had happened"
     },
@@ -4515,6 +4627,10 @@
     {
       "mot": "rien au regard de la réalité",
       "trad": "ничто по сравненію съ реальностью"
+    },
+    {
+      "mot": "rien n’interdit de",
+      "trad": null
     },
     {
       "mot": "rien à foutre",
@@ -4871,12 +4987,24 @@
   ],
   "sentiments": [
     {
+      "mot": "Il m’est venu à l’esprit que...",
+      "trad": null
+    },
+    {
       "mot": "Il y a quelque chose qui ne va pas chez moi.",
       "trad": "Что-то со мной не такъ."
     },
     {
       "mot": "Je m'étonne. Je n'y crois pas.",
       "trad": null
+    },
+    {
+      "mot": "faire subir",
+      "trad": null
+    },
+    {
+      "mot": "propice à qqch.",
+      "trad": "благопріятный для"
     },
     {
       "mot": "se sentir + adjectif | ressentir + nom | éprouver + nom | sentir + que",
@@ -4889,14 +5017,6 @@
     {
       "mot": "se soucier peu de qqch.",
       "trad": "мало безпокоиться"
-    },
-    {
-      "mot": "faire subir",
-      "trad": null
-    },
-    {
-      "mot": "propice à qqch.",
-      "trad": "благопріятный для"
     },
     {
       "mot": "soumettre",
@@ -5251,6 +5371,10 @@
       "trad": "overnight"
     },
     {
+      "mot": "durant l'enfance",
+      "trad": null
+    },
+    {
       "mot": "dès le départ",
       "trad": "from the very start"
     },
@@ -5521,6 +5645,10 @@
     {
       "mot": "à peine",
       "trad": "едва"
+    },
+    {
+      "mot": "à peut-être une minute d’intervalle",
+      "trad": null
     },
     {
       "mot": "à plus tard",
