@@ -120,6 +120,7 @@ immanquablement ~ неизбежно, безошибочно
 incontestablement ~ несомнѣнно, безспорно
 infiniment ~ безконечно
 inlassablement ~ tirelessly
+intensément
 involontairement
 joliment ~ beautifully
 lentement et sûrement
@@ -158,6 +159,7 @@ techniquement
 textuellement ~ verbatim, буквально
 typiquement
 une structure fortement charpentée
+uniformément ~ равномѣрно
 vachement ~ frigging, bloody, beastly
 visiblement ~ явно
 volontiers ~ voluntarily, willingly
@@ -891,6 +893,7 @@ Nous n’avons pas avancé d’un pas.
 Nous n’en sommes pas là. ~ До этого намъ еще далеко.
 On dirait
 On dirait que ~ Похоже,
+On en était où ? ~ Гдѣ мы остановились?
 On peut en définir trois avec assez de netteté : ~ Можно довольно четко выделить три из них:
 On sait que...
 On voit bien que... ~ We can clearly see...
