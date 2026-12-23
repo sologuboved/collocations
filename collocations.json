@@ -153,6 +153,10 @@
       "trad": null
     },
     {
+      "mot": "pris la peine de",
+      "trad": "удосужиться"
+    },
+    {
       "mot": "prétendre avoir vu",
       "trad": null
     },
@@ -267,6 +271,10 @@
     {
       "mot": "être sur le point | en passe de faire qqch.",
       "trad": null
+    },
+    {
+      "mot": "être taxé de légèreté",
+      "trad": "получить упрекъ въ"
     }
   ],
   "adverbes": [
@@ -361,6 +369,10 @@
     {
       "mot": "davantage",
       "trad": "дополнительно"
+    },
+    {
+      "mot": "de bonne foi",
+      "trad": "добросовѣстно"
     },
     {
       "mot": "décidément",
@@ -575,6 +587,10 @@
       "trad": null
     },
     {
+      "mot": "singulièrement",
+      "trad": "особенно"
+    },
+    {
       "mot": "socialement acceptable",
       "trad": null
     },
@@ -641,6 +657,10 @@
     {
       "mot": "à la légère",
       "trad": "легкомысленно, легко"
+    },
+    {
+      "mot": "à l’unanimité",
+      "trad": "единодушно"
     },
     {
       "mot": "à tâtons",
@@ -1059,6 +1079,10 @@
       "trad": "даромъ что, тогда какъ"
     },
     {
+      "mot": "au mépris des",
+      "trad": "не считаясь съ"
+    },
+    {
       "mot": "cependant | néanmoins | pour autant | pourtant | toutefois",
       "trad": "however"
     },
@@ -1268,6 +1292,10 @@
     }
   ],
   "divers": [
+    {
+      "mot": ", à tort d’ailleurs",
+      "trad": "къ тому же ошибочный"
+    },
     {
       "mot": "Elle ne fait que faire qqch.",
       "trad": null
@@ -1647,6 +1675,10 @@
       "trad": "что бы то ни было"
     },
     {
+      "mot": "tous ceux (dont j’étais à l’époque)",
+      "trad": "всѣ тѣ (и я въ томъ числѣ тогда)"
+    },
+    {
       "mot": "un réseau tel que celui-ci",
       "trad": "подобный, такой, какъ этотъ"
     },
@@ -1713,6 +1745,10 @@
       "trad": "across the street"
     },
     {
+      "mot": "dans le lointain",
+      "trad": "вдали"
+    },
+    {
       "mot": "dans le nord / au nord de",
       "trad": null
     },
@@ -1731,6 +1767,10 @@
     {
       "mot": "derrière <-> devant\nsous <-> sur\nprès de | à côté de | en face de <-> loin de\nen bas de <-> en haut de\nà gauche <-> à droite\nà l'intérieur de <-> à l'extérieur de\nle long de\nau bord de\nau centre de | au milieu de | au sein de\nau fond de\nau-dessus <-> au-dessous\ndedans <-> dehors",
       "trad": null
+    },
+    {
+      "mot": "défiler en file indienne",
+      "trad": "гуськомъ"
     },
     {
       "mot": "en chemin",
@@ -1821,7 +1861,7 @@
       "trad": "въ двухъ шагахъ отъ остановки"
     },
     {
-      "mot": "à haute altitude",
+      "mot": "à haute altitude <-> à basse altitude",
       "trad": null
     },
     {
@@ -2183,6 +2223,18 @@
       "trad": null
     },
     {
+      "mot": "ne quitter guère l’objet des yeux",
+      "trad": "почти не сводить глазъ съ предмета"
+    },
+    {
+      "mot": "nez à nez",
+      "trad": "face to face"
+    },
+    {
+      "mot": "né méfiant",
+      "trad": "отъ природы"
+    },
+    {
       "mot": "par la même occasion",
       "trad": "заодно"
     },
@@ -2261,6 +2313,10 @@
     {
       "mot": "sur la pointe des pieds",
       "trad": "на цыпочкахъ"
+    },
+    {
+      "mot": "sur le ton que l’on devine",
+      "trad": "в тоне, который легко угадать"
     },
     {
       "mot": "sur le vif",
@@ -3095,6 +3151,14 @@
       "trad": null
     },
     {
+      "mot": ", soit dit en passant,",
+      "trad": "incidentally"
+    },
+    {
+      "mot": "... pourrait donner à penser que",
+      "trad": "наводить на мысль, что"
+    },
+    {
       "mot": "Admettons que...",
       "trad": null
     },
@@ -3139,12 +3203,20 @@
       "trad": "Up to you."
     },
     {
+      "mot": "Ce point de vue en vaut bien un autre.",
+      "trad": "This viewpoint is as valid as any other."
+    },
+    {
       "mot": "Cela ne veut pas dire que",
       "trad": "Это не значитъ, что"
     },
     {
       "mot": "Cela va de soi.",
       "trad": "That goes without saying."
+    },
+    {
+      "mot": "Cette observation ne manque pas d’intérêt",
+      "trad": "не лишено"
     },
     {
       "mot": "Cette réserve faite,",
@@ -3177,6 +3249,10 @@
     {
       "mot": "En clair,",
       "trad": "иными словами"
+    },
+    {
+      "mot": "En effet !",
+      "trad": "И дѣйствительно!"
     },
     {
       "mot": "En somme,",
@@ -3261,6 +3337,10 @@
     {
       "mot": "Mais il faut noter aussi que...",
       "trad": null
+    },
+    {
+      "mot": "Mais passons sur ces bagatelles.",
+      "trad": "Пренебрежем этими пустяками."
     },
     {
       "mot": "Mais que de [qqch.] faut-il supposer pour [faire qqch.] !",
@@ -3535,6 +3615,10 @@
       "trad": null
     },
     {
+      "mot": "pouvoir être tenue pour une présomption",
+      "trad": null
+    },
+    {
       "mot": "qqch. ne se dit pas en français / qqch. est dit vieilli",
       "trad": null
     },
@@ -3573,6 +3657,10 @@
     {
       "mot": "À côté de ça,",
       "trad": "Кромѣ того"
+    },
+    {
+      "mot": "À en croire les paysans du lieu",
+      "trad": "если вѣрить"
     },
     {
       "mot": "À l’entendre,",
@@ -3977,6 +4065,10 @@
       "trad": "What does it matter that..."
     },
     {
+      "mot": "Qu'est-ce qui lui prend / a pris ?",
+      "trad": "Что на него нашло?"
+    },
+    {
       "mot": "Quel est l'objet dont on se sert pour faire qqch. ?",
       "trad": null
     },
@@ -4229,6 +4321,10 @@
       "trad": "вдобавокъ"
     },
     {
+      "mot": "de taille un peu au-dessous de la moyenne",
+      "trad": "ростом немного ниже среднего"
+    },
+    {
       "mot": "en grande partie",
       "trad": null
     },
@@ -4375,7 +4471,7 @@
       "trad": "at the expense of"
     },
     {
-      "mot": "au moyen de | à l'aide de",
+      "mot": "au moyen de | à l'aide de | par l’intermédiaire de",
       "trad": null
     },
     {
@@ -5235,6 +5331,10 @@
       "trad": null
     },
     {
+      "mot": "Sur ces entrefaites,",
+      "trad": "Meanwhile,; ~ alors"
+    },
+    {
       "mot": "Une fois que j'aurai terminé ma formation, j'espère devenir éditrice.",
       "trad": "Once I have..."
     },
@@ -5665,6 +5765,10 @@
     {
       "mot": "à l'époque",
       "trad": "back then"
+    },
+    {
+      "mot": "à la longue",
+      "trad": "in the long run"
     },
     {
       "mot": "à long terme",

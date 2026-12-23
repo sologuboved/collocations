@@ -1,4 +1,14 @@
 {
+  "absurd": [
+    "aberrant",
+    "absurde",
+    "dingue",
+    "dérisoire",
+    "extravagant",
+    "ridicule",
+    "saugrenu",
+    "singulier"
+  ],
   "annoying": [
     "agaçant",
     "contrariant",
@@ -60,14 +70,16 @@
     "une taille",
     "une échelle"
   ],
-  "flabbergast": [
-    "étonner",
-    "frapper",
-    "sidérer",
-    "stupéfier",
-    "déconcerter",
-    "décontenancer",
-    "dérouter"
+  "flabbergasted": [
+    "déconcerté",
+    "décontenancé",
+    "dérouté",
+    "étonné",
+    "frappé",
+    "perplexe",
+    "perturbé",
+    "sidéré",
+    "stupéfié"
   ],
   "gap": [
     "un écart",
@@ -98,7 +110,12 @@
     "sous-entendu",
     "tacite"
   ],
+  "inclinations": [
+    "avoir un faible pour qqch.",
+    "avoir un penchant pour la boisson"
+  ],
   "ingenious": [
+    "astucieux",
     "inventif",
     "ingénieux",
     "rusé"
