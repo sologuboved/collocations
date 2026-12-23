@@ -19,6 +19,7 @@ avoir hâte de faire qqch. ~ can't wait to
 avoir le droit de faire qqch. / à qqch.
 dispenser qqn. de faire qqch. ~ освобождать отъ обязанности
 donner le qualificatif de "..." | qualifier de
+décider qqn. à faire qqch. ~ убѣдить, сподвигнуть
 faire confiance à qqch. | ne pas s'y fier beaucoup.
 faire de la peine ~ hurt one's feelings
 faire en sorte de faire qqch. / que qqch. se passe ~ make sure to / that
@@ -40,6 +41,7 @@ prétendre avoir vu
 prévoir de | compter faire qqch. ~ планировать
 qqch. est à faire qqch. ~ слѣдуетъ
 qqch. n'est pas en reste ~ не отставать
+renoncer à faire qqch. ~ отказаться отъ намѣренія
 renoncer à qqch. ~ отказаться отъ чего-либо
 s'aviser de qqch. / de faire qqch. ~ додуматься [въ томъ числѣ ирон.]
 s'en prendre à qqn. ~ срываться на кого-нибудь
@@ -141,6 +143,7 @@ prématurément
 quasiment ~ практически, почти что
 raisonnablement
 rigoureusement
+simultanément
 socialement acceptable
 spécialement
 successivement ~ постепенно
@@ -476,6 +479,7 @@ se mettre en route ~ отправиться въ путь
 sous la parapluie
 sur Internet • le boulevard • une chaise • la photo • la place
 sur la route ~ по дорогѣ
+s’arrêter sur place ~ stopp in one's tracks
 tourner qqch. de six degrés ~ повернуть на 6 градусовъ
 tout autour de toi
 tout droit ~ straight ahead
@@ -484,8 +488,10 @@ traverser la France de bout en bout
 un petit village à 32 kilomètres à vol d’oiseau au nord-est de Besançon
 un peu partout ~ just about everywhere
 à deux pas de l'arrêt ~ въ двухъ шагахъ отъ остановки
+à haute altitude
 à la radio • télé
 à quelques kilomètres de distance
+à toute | vive allure ~ на полной | большой скорости
 à une vitesse vertigineuse
 
 FIGÉ
@@ -571,6 +577,7 @@ jusqu'à plus ample informé ~ until further notice
 la donne ~ раскладъ
 le baratin ~ bullshit
 le strict nécessaire
+mener un jour cette tâche à bout ~ довести до конца
 n'y est pas étranger ~ имеет к этому отношение, один из факторов
 ne pas poser un problème | ne pas être un souci
 par la même occasion ~ заодно
@@ -709,7 +716,7 @@ mettre en place ~ настраивать, размѣщать
 mettre en pratique
 mettre en péril
 mettre en relation ~ связывать между собой
-mettre en sourdine <-> en exergue ~ to downplay <-> to highlight
+mettre en sourdine <-> en exergue | en relief ~ to downplay <-> to highlight
 mettre en œuvre
 mettre fin à ~ положить конецъ
 mettre les connaissances en commun
@@ -847,6 +854,7 @@ Il me semble que...
 Il n'en reste pas moins que ~ Фактъ остается фактомъ, что
 Il s'en faut de beaucoup. ~ Far from it.
 Il s'est avéré que...
+Inutile de dire que ~ Разумѣется,
 J'avoue / dois avouer que / avoir fait qqch.
 J'en suis persuadée | C'est ma conviction
 Je ne peux parler que pour moi-même.
@@ -855,6 +863,7 @@ Je ne veux pas te vexer, mais non merci.
 Je te signale que moi, je... ~ Заметь, что я...
 Le hic, ~ Вотъ въ чемъ проблема
 Les amis, faut qu'on se parle.
+Loin de là. ~ Far from that.
 Mais il faut noter aussi que...
 Mais que de [qqch.] faut-il supposer pour [faire qqch.] ! ~ But what a...!
 Non seulement ... mais encore (aussi)...
@@ -862,6 +871,7 @@ Nous n’avons pas avancé d’un pas.
 Nous n’en sommes pas là. ~ До этого намъ еще далеко.
 On dirait
 On dirait que ~ Похоже,
+On peut en définir trois avec assez de netteté : ~ Можно довольно четко выделить три из них:
 On sait que...
 On voit bien que... ~ We can clearly see...
 Ou bien, variante, ~ Или скорѣе, какъ варiантъ,

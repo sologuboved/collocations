@@ -81,6 +81,10 @@
       "trad": null
     },
     {
+      "mot": "décider qqn. à faire qqch.",
+      "trad": "убѣдить, сподвигнуть"
+    },
+    {
       "mot": "faire confiance à qqch. | ne pas s'y fier beaucoup.",
       "trad": null
     },
@@ -163,6 +167,10 @@
     {
       "mot": "qqch. n'est pas en reste",
       "trad": "не отставать"
+    },
+    {
+      "mot": "renoncer à faire qqch.",
+      "trad": "отказаться отъ намѣренія"
     },
     {
       "mot": "renoncer à qqch.",
@@ -560,6 +568,10 @@
     },
     {
       "mot": "rigoureusement",
+      "trad": null
+    },
+    {
+      "mot": "simultanément",
       "trad": null
     },
     {
@@ -1773,6 +1785,10 @@
       "trad": "по дорогѣ"
     },
     {
+      "mot": "s’arrêter sur place",
+      "trad": "stopp in one's tracks"
+    },
+    {
       "mot": "tourner qqch. de six degrés",
       "trad": "повернуть на 6 градусовъ"
     },
@@ -1805,12 +1821,20 @@
       "trad": "въ двухъ шагахъ отъ остановки"
     },
     {
+      "mot": "à haute altitude",
+      "trad": null
+    },
+    {
       "mot": "à la radio • télé",
       "trad": null
     },
     {
       "mot": "à quelques kilomètres de distance",
       "trad": null
+    },
+    {
+      "mot": "à toute | vive allure",
+      "trad": "на полной | большой скорости"
     },
     {
       "mot": "à une vitesse vertigineuse",
@@ -2145,6 +2169,10 @@
     {
       "mot": "le strict nécessaire",
       "trad": null
+    },
+    {
+      "mot": "mener un jour cette tâche à bout",
+      "trad": "довести до конца"
     },
     {
       "mot": "n'y est pas étranger",
@@ -3191,6 +3219,10 @@
       "trad": null
     },
     {
+      "mot": "Inutile de dire que",
+      "trad": "Разумѣется,"
+    },
+    {
       "mot": "J'avoue / dois avouer que / avoir fait qqch.",
       "trad": null
     },
@@ -3223,6 +3255,10 @@
       "trad": null
     },
     {
+      "mot": "Loin de là.",
+      "trad": "Far from that."
+    },
+    {
       "mot": "Mais il faut noter aussi que...",
       "trad": null
     },
@@ -3249,6 +3285,10 @@
     {
       "mot": "On dirait que",
       "trad": "Похоже,"
+    },
+    {
+      "mot": "On peut en définir trois avec assez de netteté :",
+      "trad": "Можно довольно четко выделить три из них:"
     },
     {
       "mot": "On sait que...",
