@@ -65,6 +65,7 @@
     "éphémère"
   ],
   "extent": [
+    "un créateur de la taille de Wagner",
     "une ampleur",
     "une envergure",
     "une taille",
@@ -113,6 +114,15 @@
     "Ce truc relève de la magie. [On classe la chose dans la catégorie 'magie']",
     "Ce truc touche à la psychologie."
   ],
+  "implement": [
+    "accomplir qqch.",
+    "commettre qqch.",
+    "effectuer qqch.",
+    "exécuter qqch.",
+    "mettre en œuvre qqch.",
+    "opérer qqch.",
+    "réaliser qqch."
+  ],
   "implicit": [
     "implicite",
     "sous-entendu",
@@ -120,7 +130,8 @@
   ],
   "inclinations": [
     "avoir un faible pour qqch.",
-    "avoir un penchant pour la boisson"
+    "avoir un penchant pour la boisson",
+    "avoir un goût de l’ascèse"
   ],
   "ingenious": [
     "astucieux",
@@ -157,7 +168,8 @@
     "les fadaises",
     "les ragots <m>",
     "les sornettes",
-    "les sottises"
+    "les sottises",
+    "les élucubrations"
   ],
   "passions": [
     "convoitise",
@@ -209,6 +221,11 @@
     "taciturne",
     "timide"
   ],
+  "ruse": [
+    "un artifice",
+    "une astuce",
+    "une ruse"
+  ],
   "satisfy": [
     "combler",
     "satisfaire"
@@ -254,6 +271,7 @@
     "concluant",
     "convaincant",
     "d'une grande portée",
+    "de poids",
     "démonstratif",
     "inattaquable",
     "incontestable",
