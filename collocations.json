@@ -5,6 +5,10 @@
       "trad": "Serves him right."
     },
     {
+      "mot": "C’est l’opinion vers laquelle je penche actuellement.",
+      "trad": "This is the opinion I currently lean toward."
+    },
+    {
       "mot": "Il faudra que je fasse avec.",
       "trad": "I'll have to deal with it."
     },
@@ -59,6 +63,10 @@
     {
       "mot": "actionner un moyen de défense",
       "trad": "задѣйствовать"
+    },
+    {
+      "mot": "avoir affaire à qqch.",
+      "trad": "имѣть дѣло съ"
     },
     {
       "mot": "avoir failli faire qqch.",
@@ -1137,6 +1145,10 @@
       "trad": null
     },
     {
+      "mot": "pour peu que la patience ne lui manque pas",
+      "trad": "при условіи, что ему / ей хватитъ терпѣнія"
+    },
+    {
       "mot": "pourvu que ce soit",
       "trad": "только бы (aussi ~ à condition que, provided)"
     },
@@ -1335,6 +1347,10 @@
     {
       "mot": "au point jersey",
       "trad": "въ техникѣ лицевой глади"
+    },
+    {
+      "mot": "autrement qu’en faisant qqch.",
+      "trad": "инымъ образомъ, нежели"
     },
     {
       "mot": "bien entendu",
@@ -1903,6 +1919,10 @@
       "trad": "Good riddance."
     },
     {
+      "mot": "C’était chose facile :",
+      "trad": null
+    },
+    {
       "mot": "Franchement, t’abuses ! | C’est abusé !",
       "trad": "Ты перегибаешь палку! | Это переборъ."
     },
@@ -2127,6 +2147,10 @@
       "trad": "implicitly"
     },
     {
+      "mot": "en fin de vague",
+      "trad": "въ концѣ волны"
+    },
+    {
       "mot": "en flèche",
       "trad": "стремительно"
     },
@@ -2241,6 +2265,10 @@
     {
       "mot": "né méfiant",
       "trad": "отъ природы"
+    },
+    {
+      "mot": "par acquit de conscience",
+      "trad": "для очистки совѣсти"
     },
     {
       "mot": "par la même occasion",
@@ -2665,6 +2693,10 @@
     {
       "mot": "de façon régulière",
       "trad": null
+    },
+    {
+      "mot": "de façon saisissante | éclatante",
+      "trad": "strikingly"
     },
     {
       "mot": "de façon éclatante",
@@ -3167,6 +3199,10 @@
       "trad": "incidentally"
     },
     {
+      "mot": ", soulignons-le,",
+      "trad": null
+    },
+    {
       "mot": "... pourrait donner à penser que",
       "trad": "наводить на мысль, что"
     },
@@ -3611,6 +3647,10 @@
       "trad": null
     },
     {
+      "mot": "poser en terme de science, non de spéculation ni de témoignage",
+      "trad": null
+    },
+    {
       "mot": "pour ainsi dire | c'est-à-dire | on va dire | disons | à peu près",
       "trad": null
     },
@@ -4029,6 +4069,10 @@
       "trad": "Either is fine."
     },
     {
+      "mot": "Les gendarmes sont optimistes en prêtant de tels engins à l’armée.",
+      "trad": "приписывать"
+    },
+    {
       "mot": "Les partisans de cette théorie tiennent le raisonnement suivant",
       "trad": null
     },
@@ -4051,6 +4095,10 @@
     {
       "mot": "Mon plus beau souvenir reste à venir.",
       "trad": null
+    },
+    {
+      "mot": "Notre satisfaction était d’autant plus grande qu’à l’examen, les équations de Menzel se fondaient sur une supposition intenable.",
+      "trad": "по разсмотреніи несостоятельное предположеніе"
     },
     {
       "mot": "On a beau lui donner rendez-vous plus tôt que l'heure prévue, il se débrouille toujours pour ne pas faillir à sa réputation.",
@@ -4106,6 +4154,10 @@
     },
     {
       "mot": "Résultat : néant.",
+      "trad": null
+    },
+    {
+      "mot": "Selon une expression souvent répétée, si nous n’avons pas appris grand-chose sur les O.V.N.I., en revanche les O.V.N.I. nous ont beaucoup appris.",
       "trad": null
     },
     {
@@ -4787,6 +4839,10 @@
     {
       "mot": "rien à foutre",
       "trad": "couldn't give a fuck"
+    },
+    {
+      "mot": "réduire à rien",
+      "trad": "свести къ нулю"
     },
     {
       "mot": "Ça n'a rien à faire ici.",
@@ -5485,6 +5541,10 @@
     {
       "mot": "dans la même journée",
       "trad": "въ тотъ же день"
+    },
+    {
+      "mot": "de nos jours",
+      "trad": "nowadays"
     },
     {
       "mot": "de nouveau",

@@ -1,5 +1,6 @@
 ACTIONS
 Bien fait pour lui. ~ Serves him right.
+C’est l’opinion vers laquelle je penche actuellement. ~ This is the opinion I currently lean toward.
 Il faudra que je fasse avec. ~ I'll have to deal with it.
 Il n'en fallait pas plus pour faire qqch. ~ Ничего больше не нужно было, чтобы...
 Il nous tarde déjà ! ~ Мы уже с нетерпением ждем!
@@ -14,6 +15,7 @@ Nous aviserons plus tard. | J'aviserai. ~ We'll decide later. | Тогда и п
 Pas que j'aie spécialement fait qqch. ... ~ Не то чтобы я особенно (въ прошломъ)
 Vous n'avez plus de faire qqch. ~ Вамъ больше не нужно...
 actionner un moyen de défense ~ задѣйствовать
+avoir affaire à qqch. ~ имѣть дѣло съ
 avoir failli faire qqch. ~ едва не
 avoir hâte de faire qqch. ~ can't wait to
 avoir le droit de faire qqch. / à qqch.
@@ -292,6 +294,7 @@ CONDITIONS
 J'accepte votre proposition, sous réserve que
 Je suis d'accord pour mais je pose une condition ; j'ai aussi une exigence
 Mon accord dépend de / implique
+pour peu que la patience ne lui manque pas ~ при условіи, что ему / ей хватитъ терпѣнія
 pourvu que ce soit ~ только бы (aussi ~ à condition que, provided)
 sauf si | excepté si | hormis celui de
 à condition de / que
@@ -348,6 +351,7 @@ au hasard ~ наугадъ
 au lieu de ~ instead of
 au mieux ~ at best
 au point jersey ~ въ техникѣ лицевой глади
+autrement qu’en faisant qqch. ~ инымъ образомъ, нежели
 bien entendu
 d'ailleurs | au fait ~ кстати говоря
 davantage les... que les... ~ скорѣе ..., нежели ...
@@ -510,6 +514,7 @@ FIGÉ
 (ne pas) faire son âge ~ выглядѣть на свой возраст
 , à tort,
 Bon débarras. ~ Good riddance.
+C’était chose facile :
 Franchement, t’abuses ! | C’est abusé ! ~ Ты перегибаешь палку! | Это переборъ.
 [créer] de toutes pièces ~ from scratch
 [ne pas changer] grand-chose
@@ -566,6 +571,7 @@ en courant ~ на бѣгу / бѣгомъ
 en direct ~ въ прямомъ эфирѣ
 en déplacement ~ въ дорогѣ
 en filigrane ~ implicitly
+en fin de vague ~ въ концѣ волны
 en flèche ~ стремительно
 en grandeur nature ~ full-scale
 en harmonie | en phase avec
@@ -595,6 +601,7 @@ ne pas poser un problème | ne pas être un souci
 ne quitter guère l’objet des yeux ~ почти не сводить глазъ съ предмета
 nez à nez ~ face to face
 né méfiant ~ отъ природы
+par acquit de conscience ~ для очистки совѣсти
 par la même occasion ~ заодно
 par-dessus la marché ~ въ придачу
 perdre du temps à faire qqch.
@@ -707,6 +714,7 @@ de cette façon ~ такимъ образомъ
 de façon générale | d'une façon plus générale ~ generally speaking
 de façon peu assidue ~ admittedly
 de façon régulière
+de façon saisissante | éclatante ~ strikingly
 de façon éclatante ~ in a striking manner
 de la même manière
 de manière interchangeable ~ interchangeably
@@ -790,6 +798,7 @@ Le ciel est dégagé. | Il y a des éclarcies. Le temps est clair.
 Le temps est humide.
 Le temps est orageux. | Il y a de l'orage (qui monte). | Il y a un orage qui se prépare. ~ Le temps est à l'orage.
 Quel temps fait-il ? | Il fair quel temps ?
+pleuvoir | neiger dru ~ to rain / snow hard
 
 OPPOSITIONS
 (bien) au contraire ~ (ровно) наоборотъ
@@ -840,6 +849,7 @@ PAROLES
 , nuance ~ уточнимъ (ирон.)
 , paraît-il,
 , soit dit en passant, ~ incidentally
+, soulignons-le,
 ... pourrait donner à penser que ~ наводить на мысль, что
 Admettons que...
 Affaire de lecture : ~ вопросъ интерпретаціи
@@ -951,9 +961,10 @@ mouais ~ ну да
 on pourrait se dire que ~ one might think that
 or ~ однако
 pas de souci
-pour ainsi dire | c'est-à-dire | on va dire | à peu près
+poser en terme de science, non de spéculation ni de témoignage
+pour ainsi dire | c'est-à-dire | on va dire | disons | à peu près
 pour autant que je puisse en juger
-pour le moins ~ мягко говоря
+pour le moins ~ мягко говоря, по меньшей мѣрѣ
 pour ma part | en ce qui me concerne ~ as for me
 pour être plus précise
 pouvoir être tenue pour une présomption
@@ -1057,12 +1068,14 @@ La tour Eiffel a dû choquer au début.
 Le courant est bien passé. ~ Мы сразу нашли общій языкъ.
 Les choses ne se sont pas réellement passées de la sorte. ~ Things didn't actually happen that way.
 Les deux me vont. ~ Either is fine.
+Les gendarmes sont optimistes en prêtant de tels engins à l’armée. ~ приписывать
 Les partisans de cette théorie tiennent le raisonnement suivant
 L’objet présentait tour à tour, suivant ses mouvements et sa position, la forme d’un cercle, d’une assiette ou d’un cigare ~ въ зависимости отъ
 Mais croyez-moi, s’ils savaient ce que l’on en a fait, ils ne seraient pas contents !
 Mais il manquait quelqu'un pour que la soirée soit vraiment parfaite. ~ But someone was missing for the night to truly be perfect.
 Mais tu ne laisses rien passer, toi, pas vrai ?
 Mon plus beau souvenir reste à venir.
+Notre satisfaction était d’autant plus grande qu’à l’examen, les équations de Menzel se fondaient sur une supposition intenable. ~ по разсмотреніи несостоятельное предположеніе
 On a beau lui donner rendez-vous plus tôt que l'heure prévue, il se débrouille toujours pour ne pas faillir à sa réputation. ~ No matter how early you arrange to meet him, he always manages to live up to his reputation.
 On n'est pas sorti de l'auberge. ~ We are not out of the woods yet.
 On pouvait s'y attendre ~ That was to be expected
@@ -1077,6 +1090,7 @@ Quelles pensées et quelles associations ce tableau t'évoque-t-il ?
 Raison de plus pour faire qqch.
 Ras-le-bol de l'état policier ! ~ хватитъ полицейщины
 Résultat : néant.
+Selon une expression souvent répétée, si nous n’avons pas appris grand-chose sur les O.V.N.I., en revanche les O.V.N.I. nous ont beaucoup appris.
 Sur cette question trop d'idées me viennent en tête. Passons.
 Telle est la première question.
 Telles sont les questions que l’on aurait dû se poser d’abord naguère, sans avoir la moindre chance d’arriver à une réponse qui mette tout le monde d’accord.
@@ -1253,6 +1267,7 @@ pouvoir faire qqch. rien qu'en faisant qqch. ~ be able to do sth.just by doing s
 rien au regard de la réalité ~ ничто по сравненію съ реальностью
 rien n’interdit de
 rien à foutre ~ couldn't give a fuck
+réduire à rien ~ свести къ нулю
 Ça n'a rien à faire ici. ~ Этому здѣсь не мѣсто.
 Ça n'a rien à voir avec ce que... ~ This has nothing to do with...
 Ça n'a rien à voir.
@@ -1438,6 +1453,7 @@ dans l'avenir
 dans la foulée ~ сразу
 dans la journée ~ during the daytime
 dans la même journée ~ въ тотъ же день
+de nos jours ~ nowadays
 de nouveau ~ заново
 de tous temps ~ во всѣ времена
 depuis belle lurette ~ съ давнихъ поръ [fam.]
