@@ -2979,6 +2979,10 @@
     {
       "mot": "Quel temps fait-il ? | Il fair quel temps ?",
       "trad": null
+    },
+    {
+      "mot": "pleuvoir | neiger dru",
+      "trad": "to rain / snow hard"
     }
   ],
   "oppositions": [

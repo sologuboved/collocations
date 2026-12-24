@@ -147,6 +147,7 @@
     "les billevesées",
     "les broutilles",
     "les fadaises",
+    "les ragots <m>",
     "les sornettes",
     "les sottises"
   ],
@@ -209,6 +210,12 @@
     "un buisson",
     "un fourré",
     "un maquis"
+  ],
+  "skim": [
+    "feuilleter",
+    "lire en diagonale",
+    "parcourir",
+    "survoler"
   ],
   "spoil": [
     "abîmer",
