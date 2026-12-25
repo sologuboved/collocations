@@ -599,6 +599,10 @@
       "trad": null
     },
     {
+      "mot": "silencieusement <-> à voix haute",
+      "trad": "молча"
+    },
+    {
       "mot": "singulièrement",
       "trad": "особенно"
     },
@@ -2097,10 +2101,6 @@
     {
       "mot": "de toutes pièces",
       "trad": "from scratch"
-    },
-    {
-      "mot": "de vive voix",
-      "trad": null
     },
     {
       "mot": "de vive voix <-> par écrit",
@@ -4683,6 +4683,10 @@
       "trad": "въ качествѣ"
     },
     {
+      "mot": "en ta présence / en présence d'autrui",
+      "trad": null
+    },
+    {
       "mot": "en tant que qqn.",
       "trad": "as a"
     },
@@ -5937,6 +5941,10 @@
     {
       "mot": "à plusieurs reprises",
       "trad": null
+    },
+    {
+      "mot": "à présent",
+      "trad": "at present"
     },
     {
       "mot": "à temps | à l'heure",
