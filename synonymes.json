@@ -31,6 +31,13 @@
     "hurluberlu",
     "loufoque"
   ],
+  "decrease": [
+    "(s')amenuiser",
+    "baisser",
+    "décroître",
+    "diminuer",
+    "réduire"
+  ],
   "delete": [
     "abolir",
     "annuler",
@@ -139,7 +146,28 @@
   "inclinations": [
     "avoir un faible pour qqch.",
     "avoir un penchant pour la boisson",
-    "avoir un goût de l’ascèse"
+    "avoir un goût de l’ascèse",
+    "avoir une tendance à qqch."
+  ],
+  "include": [
+    "comporter qqch.",
+    "comprendre inclure qqch.",
+    "compter qqch.",
+    "consister en qqch.",
+    "contenir qqch.",
+    "englober qqch.",
+    "inclure qqch.",
+    "intégrer qqch.",
+    "se composer de qqch."
+  ],
+  "increase": [
+    "(s')accroître",
+    "(s')agrandir",
+    "(s')augmenter",
+    "(s')élever",
+    "croître",
+    "grandir",
+    "hausser"
   ],
   "ingenious": [
     "astucieux",
